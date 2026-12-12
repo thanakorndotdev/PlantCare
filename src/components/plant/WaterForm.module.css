@@ -1,0 +1,28 @@
+.form {
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  background: var(--blue-light);
+}
+
+.title {
+  margin: 0 0 10px;
+  color: var(--blue);
+  font-size: 1.05rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: 190px 1fr auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.fields > label {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .fields {
+    grid-template-columns: 1fr;
+  }
+}

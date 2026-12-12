@@ -1,0 +1,45 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.thumb {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--green-light);
+}
+
+.info {
+  flex: 1;
+  min-width: 160px;
+}
+
+.name {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.name:hover {
+  color: var(--green);
+}
+
+.meta {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

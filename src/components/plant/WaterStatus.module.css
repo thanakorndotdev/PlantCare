@@ -1,0 +1,28 @@
+.status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.ok {
+  background: var(--green-light);
+  color: var(--green-dark);
+}
+
+.soon {
+  background: var(--blue-light);
+  color: var(--blue);
+}
+
+.today {
+  background: #fff0db;
+  color: var(--orange);
+}
+
+.late {
+  background: #fde8e8;
+  color: var(--red);
+}

@@ -1,0 +1,128 @@
+{
+  "plants": [
+    {
+      "id": "monstera",
+      "name": "มอนสเตอร่า",
+      "type": "ไม้ใบ",
+      "location": "ในบ้าน",
+      "plantedDate": "2026-08-15",
+      "waterEvery": 7,
+      "imageUrl": "/images/monstera.svg",
+      "note": "ชอบแดดรำไร รอให้ดินแห้งก่อนค่อยรดน้ำ"
+    },
+    {
+      "id": "jasmine",
+      "name": "มะลิ",
+      "type": "ไม้ดอก",
+      "location": "ระเบียง",
+      "plantedDate": "2026-10-01",
+      "waterEvery": 2,
+      "imageUrl": "/images/jasmine.svg",
+      "note": "ดอกบานตอนเย็น หอมมาก"
+    },
+    {
+      "id": "cactus",
+      "name": "แคคตัสหน้าโต๊ะ",
+      "type": "ไม้อวบน้ำ",
+      "location": "ในบ้าน",
+      "plantedDate": "2026-06-20",
+      "waterEvery": 14,
+      "imageUrl": "/images/cactus.svg",
+      "note": "รดน้ำน้อย ๆ พอ ห้ามให้ดินแฉะ"
+    },
+    {
+      "id": "basil",
+      "name": "โหระพา",
+      "type": "ผักสวนครัว",
+      "location": "สวน",
+      "plantedDate": "2026-11-10",
+      "waterEvery": 1,
+      "imageUrl": "/images/basil.svg",
+      "note": "เด็ดใบไปใส่แกงเขียวหวานได้แล้ว"
+    },
+    {
+      "id": "rose",
+      "name": "กุหลาบมอญ",
+      "type": "ไม้ดอก",
+      "location": "สวน",
+      "plantedDate": "2026-09-05",
+      "waterEvery": 3,
+      "imageUrl": "/images/rose.svg",
+      "note": "ใส่ปุ๋ยเดือนละครั้ง"
+    }
+  ],
+  "waterings": [
+    { "id": "w1", "plantId": "monstera", "date": "2026-11-16", "note": "" },
+    { "id": "w2", "plantId": "monstera", "date": "2026-11-23", "note": "" },
+    { "id": "w3", "plantId": "monstera", "date": "2026-11-30", "note": "ใส่ปุ๋ยน้ำด้วย" },
+    { "id": "w4", "plantId": "jasmine", "date": "2026-11-30", "note": "" },
+    { "id": "w5", "plantId": "jasmine", "date": "2026-12-02", "note": "" },
+    { "id": "w6", "plantId": "jasmine", "date": "2026-12-04", "note": "ดอกตูมเยอะมาก" },
+    { "id": "w7", "plantId": "cactus", "date": "2026-11-14", "note": "" },
+    { "id": "w8", "plantId": "cactus", "date": "2026-11-28", "note": "" },
+    { "id": "w9", "plantId": "basil", "date": "2026-12-04", "note": "" },
+    { "id": "w10", "plantId": "basil", "date": "2026-12-05", "note": "ดินแห้งเร็วมาก" },
+    { "id": "w11", "plantId": "basil", "date": "2026-12-06", "note": "" },
+    { "id": "w12", "plantId": "rose", "date": "2026-11-29", "note": "" },
+    { "id": "w13", "plantId": "rose", "date": "2026-12-02", "note": "" },
+    { "id": "w14", "plantId": "rose", "date": "2026-12-05", "note": "" }
+  ],
+  "growths": [
+    {
+      "id": "g1",
+      "plantId": "basil",
+      "date": "2026-11-10",
+      "height": 3,
+      "imageUrl": "/images/sprout-1.svg",
+      "note": "เพิ่งย้ายต้นกล้าลงกระถาง"
+    },
+    {
+      "id": "g2",
+      "plantId": "basil",
+      "date": "2026-11-20",
+      "height": 8,
+      "imageUrl": "/images/sprout-2.svg",
+      "note": "ใบจริงออกแล้ว"
+    },
+    {
+      "id": "g3",
+      "plantId": "basil",
+      "date": "2026-11-30",
+      "height": 15,
+      "imageUrl": "/images/sprout-3.svg",
+      "note": "เริ่มแตกกิ่งข้าง"
+    },
+    {
+      "id": "g4",
+      "plantId": "basil",
+      "date": "2026-12-06",
+      "height": 21,
+      "imageUrl": "/images/basil.svg",
+      "note": "เด็ดยอดครั้งแรก"
+    },
+    {
+      "id": "g5",
+      "plantId": "monstera",
+      "date": "2026-08-15",
+      "height": 30,
+      "imageUrl": "/images/monstera-young.svg",
+      "note": "ซื้อมาจากตลาดต้นไม้ มีแค่ 2 ใบ"
+    },
+    {
+      "id": "g6",
+      "plantId": "monstera",
+      "date": "2026-11-15",
+      "height": 52,
+      "imageUrl": "/images/monstera.svg",
+      "note": "ใบใหม่มีรอยแฉกแล้ว ย้ายกระถางใหญ่ขึ้น"
+    },
+    {
+      "id": "g7",
+      "plantId": "jasmine",
+      "date": "2026-11-20",
+      "height": 35,
+      "imageUrl": "/images/jasmine.svg",
+      "note": "ดอกแรกบานแล้ว"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+/* class ที่หลายหน้าใช้ซ้ำกัน: ปุ่ม, กล่อง, หัวข้อ, ช่องกรอกฟอร์ม */
+
+/* ---------- ปุ่ม ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: white;
+  color: var(--text);
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.btn:hover {
+  background: var(--bg);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primary {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+
+.primary:hover {
+  background: var(--green-dark);
+}
+
+.water {
+  background: var(--blue-light);
+  border-color: #cfe3f3;
+  color: var(--blue);
+}
+
+.water:hover {
+  background: #d3e7f7;
+}
+
+.danger {
+  color: var(--red);
+  border-color: #f1caca;
+}
+
+.danger:hover {
+  background: #fdeeee;
+}
+
+.small {
+  padding: 4px 12px;
+  font-size: 0.85rem;
+}
+
+/* ---------- กล่องกับหัวข้อ ---------- */
+.card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.pageTitle {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+}
+
+.subtitle {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+.breadcrumb {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.empty {
+  margin: 0;
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+  background: white;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+}
+
+/* ข้อความระหว่างรอ server ตอบ */
+.loading {
+  margin: 0;
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- ฟอร์ม ---------- */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.inputError {
+  border-color: var(--red);
+  background: #fff7f7;
+}
+
+.error {
+  margin: 0;
+  color: var(--red);
+  font-size: 0.85rem;
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.formButtons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}

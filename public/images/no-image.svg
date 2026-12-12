@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f1f3ef" />
+  <circle cx="200" cy="140" r="110" fill="#e7ebe4" />
+
+  <!-- ต้นไม้เส้นประ = ยังไม่มีรูป -->
+  <g fill="none" stroke="#b6bfb3" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round">
+    <path d="M200 192 V138" />
+    <path d="M200 162 C180 162 166 148 164 128 C184 128 198 142 200 162 Z" />
+    <path d="M200 148 C220 148 234 134 236 114 C216 114 202 128 200 148 Z" />
+  </g>
+
+  <ellipse cx="200" cy="273" rx="74" ry="9" fill="#24412d" opacity="0.08" />
+  <path d="M156 206 H244 L232 270 H168 Z" fill="#cfd6cc" />
+  <rect x="146" y="192" width="108" height="18" rx="6" fill="#dde3da" />
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <!-- รูใบมอนสเตอร่า: สีดำใน mask = เจาะทะลุ -->
+    <mask id="holes" maskUnits="userSpaceOnUse" x="-70" y="-125" width="140" height="132">
+      <rect x="-70" y="-125" width="140" height="132" fill="#fff" />
+      <g stroke="#000" stroke-width="5" stroke-linecap="round">
+        <path d="M-50 -42 L-17 -40" />
+        <path d="M-56 -68 L-19 -64" />
+        <path d="M-44 -94 L-14 -86" />
+        <path d="M50 -42 L17 -40" />
+        <path d="M56 -68 L19 -64" />
+        <path d="M44 -94 L14 -86" />
+      </g>
+    </mask>
+    <g id="leaf">
+      <path d="M0 0 C-46 -12 -62 -72 -24 -108 C-9 -121 9 -121 24 -108 C62 -72 46 -12 0 0 Z" fill="#2f8a4f" mask="url(#holes)" />
+      <path d="M0 -4 V-110" stroke="#1f6b3a" stroke-width="3" stroke-linecap="round" fill="none" />
+    </g>
+  </defs>
+
+  <rect width="400" height="300" fill="#eef6ea" />
+  <circle cx="200" cy="138" r="125" fill="#dcefd9" />
+
+  <g stroke="#3f8f4f" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M200 198 C196 172 176 150 152 132" />
+    <path d="M200 198 C204 172 224 150 248 130" />
+    <path d="M200 198 C199 170 198 146 198 124" />
+    <path d="M200 198 C206 186 222 172 240 164" />
+    <path d="M200 198 C194 186 178 172 160 166" />
+  </g>
+  <use href="#leaf" transform="translate(160 166) rotate(-84) scale(0.7)" />
+  <use href="#leaf" transform="translate(240 164) rotate(82) scale(0.7)" />
+  <use href="#leaf" transform="translate(152 132) rotate(-48) scale(0.85)" />
+  <use href="#leaf" transform="translate(248 130) rotate(48) scale(0.85)" />
+  <use href="#leaf" transform="translate(198 124) rotate(-4) scale(0.95)" />
+
+  <ellipse cx="200" cy="273" rx="74" ry="9" fill="#24412d" opacity="0.12" />
+  <path d="M156 206 H244 L232 270 H168 Z" fill="#c8693f" />
+  <path d="M156 206 H244 L242 216 H158 Z" fill="#a9532e" opacity="0.5" />
+  <rect x="146" y="192" width="108" height="18" rx="6" fill="#de7f52" />
+</svg>

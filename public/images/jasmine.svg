@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <g id="flower">
+      <g fill="#ffffff" stroke="#e1e7dc" stroke-width="1">
+        <ellipse cy="-9" rx="5.5" ry="9" />
+        <ellipse cy="-9" rx="5.5" ry="9" transform="rotate(72)" />
+        <ellipse cy="-9" rx="5.5" ry="9" transform="rotate(144)" />
+        <ellipse cy="-9" rx="5.5" ry="9" transform="rotate(216)" />
+        <ellipse cy="-9" rx="5.5" ry="9" transform="rotate(288)" />
+      </g>
+      <circle r="3.5" fill="#f2c94c" />
+    </g>
+    <ellipse id="leaf" rx="8" ry="15" fill="#58a762" />
+    <ellipse id="bud" rx="4" ry="7" fill="#fbfbf4" stroke="#e1e7dc" />
+  </defs>
+
+  <rect width="400" height="300" fill="#f3f6ee" />
+  <circle cx="200" cy="135" r="120" fill="#e4efdc" />
+
+  <!-- พุ่มใบ -->
+  <g fill="#3a7f45">
+    <circle cx="200" cy="140" r="58" />
+    <circle cx="156" cy="162" r="40" />
+    <circle cx="244" cy="162" r="40" />
+    <circle cx="176" cy="108" r="38" />
+    <circle cx="226" cy="106" r="36" />
+    <circle cx="200" cy="86" r="28" />
+  </g>
+  <use href="#leaf" transform="translate(150 140) rotate(-30)" />
+  <use href="#leaf" transform="translate(172 120) rotate(20)" />
+  <use href="#leaf" transform="translate(230 125) rotate(-25)" />
+  <use href="#leaf" transform="translate(252 150) rotate(35)" />
+  <use href="#leaf" transform="translate(205 100) rotate(10)" />
+  <use href="#leaf" transform="translate(185 165) rotate(-50)" />
+  <use href="#leaf" transform="translate(220 172) rotate(45)" />
+  <use href="#leaf" transform="translate(138 176) rotate(-70)" />
+  <use href="#leaf" transform="translate(264 178) rotate(70)" />
+  <use href="#leaf" transform="translate(198 145) rotate(5)" />
+  <use href="#leaf" transform="translate(214 74) rotate(15)" />
+  <use href="#leaf" transform="translate(180 84) rotate(-20)" />
+
+  <use href="#flower" transform="translate(168 100)" />
+  <use href="#flower" transform="translate(224 92) rotate(20)" />
+  <use href="#flower" transform="translate(252 138) rotate(10)" />
+  <use href="#flower" transform="translate(148 150) rotate(-15)" />
+  <use href="#flower" transform="translate(202 124)" />
+  <use href="#flower" transform="translate(234 170) rotate(30)" />
+  <use href="#flower" transform="translate(174 178)" />
+  <use href="#flower" transform="translate(204 70) rotate(-10)" />
+  <use href="#flower" transform="translate(126 170)" />
+  <use href="#flower" transform="translate(274 164) rotate(15)" />
+  <use href="#bud" transform="translate(188 78) rotate(-20)" />
+  <use href="#bud" transform="translate(246 114) rotate(25)" />
+  <use href="#bud" transform="translate(160 126) rotate(-35)" />
+
+  <ellipse cx="200" cy="273" rx="74" ry="9" fill="#24412d" opacity="0.12" />
+  <path d="M156 206 H244 L232 270 H168 Z" fill="#c8693f" />
+  <path d="M156 206 H244 L242 216 H158 Z" fill="#a9532e" opacity="0.5" />
+  <rect x="146" y="192" width="108" height="18" rx="6" fill="#de7f52" />
+</svg>

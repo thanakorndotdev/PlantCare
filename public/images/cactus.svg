@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f6f3ea" />
+  <circle cx="200" cy="140" r="120" fill="#ece6d3" />
+
+  <!-- แขนซ้ายกับแขนขวา -->
+  <g fill="none" stroke="#5aa565" stroke-linecap="round">
+    <path d="M184 160 H160 Q146 160 146 146 V116" stroke-width="24" />
+    <path d="M216 138 H238 Q252 138 252 124 V98" stroke-width="22" />
+  </g>
+
+  <!-- ลำต้น -->
+  <rect x="176" y="62" width="48" height="140" rx="24" fill="#5aa565" />
+
+  <!-- ร่อง -->
+  <g stroke="#478f52" stroke-width="3" stroke-linecap="round">
+    <path d="M192 78 V196" />
+    <path d="M208 78 V196" />
+    <path d="M146 120 V150" />
+    <path d="M252 102 V130" />
+  </g>
+
+  <!-- หนาม -->
+  <g stroke="#fbf6dc" stroke-width="2" stroke-linecap="round">
+    <path d="M177 92 l-7 -3" />
+    <path d="M177 118 l-7 -3" />
+    <path d="M177 144 l-7 -3" />
+    <path d="M177 176 l-7 -3" />
+    <path d="M223 84 l7 -3" />
+    <path d="M223 110 l7 -3" />
+    <path d="M223 160 l7 -3" />
+    <path d="M223 186 l7 -3" />
+    <path d="M134 126 l-7 -2" />
+    <path d="M134 142 l-7 -2" />
+    <path d="M263 108 l7 -2" />
+    <path d="M263 122 l7 -2" />
+    <path d="M192 100 l-4 -4 M192 100 l4 -4" />
+    <path d="M208 126 l-4 -4 M208 126 l4 -4" />
+    <path d="M192 152 l-4 -4 M192 152 l4 -4" />
+    <path d="M208 178 l-4 -4 M208 178 l4 -4" />
+  </g>
+
+  <!-- ดอกบนยอด -->
+  <g transform="translate(200 62)">
+    <ellipse cy="-8" rx="6" ry="11" fill="#f27aa0" transform="rotate(-50)" />
+    <ellipse cy="-8" rx="6" ry="11" fill="#f27aa0" transform="rotate(50)" />
+    <ellipse cy="-9" rx="6" ry="11" fill="#f48cae" />
+    <circle cy="-3" r="4" fill="#f9d65c" />
+  </g>
+
+  <ellipse cx="200" cy="273" rx="74" ry="9" fill="#24412d" opacity="0.12" />
+  <path d="M156 206 H244 L232 270 H168 Z" fill="#c8693f" />
+  <path d="M156 206 H244 L242 216 H158 Z" fill="#a9532e" opacity="0.5" />
+  <rect x="146" y="192" width="108" height="18" rx="6" fill="#de7f52" />
+</svg>

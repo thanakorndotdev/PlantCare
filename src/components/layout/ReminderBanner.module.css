@@ -1,0 +1,38 @@
+.banner {
+  background: var(--yellow);
+  border-bottom: 1px solid #f0dfa8;
+  color: #6b4a00;
+}
+
+.inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.text {
+  flex: 1;
+  margin: 0;
+}
+
+.link {
+  color: #8a5a00;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.close {
+  padding: 2px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #8a5a00;
+  cursor: pointer;
+}
+
+.close:hover {
+  background: rgba(0, 0, 0, 0.06);
+}

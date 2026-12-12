@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0 C-16 -8 -18 -32 0 -44 C18 -32 16 -8 0 0 Z" fill="#66bf66" />
+      <path d="M0 -2 V-38" stroke="#479c49" stroke-width="2" stroke-linecap="round" fill="none" />
+    </g>
+  </defs>
+
+  <rect width="400" height="300" fill="#f3f7ee" />
+  <circle cx="200" cy="148" r="112" fill="#e6f0dc" />
+
+  <ellipse cx="200" cy="273" rx="74" ry="9" fill="#24412d" opacity="0.12" />
+  <path d="M156 206 H244 L232 270 H168 Z" fill="#c8693f" />
+  <path d="M156 206 H244 L242 216 H158 Z" fill="#a9532e" opacity="0.5" />
+  <rect x="146" y="192" width="108" height="18" rx="6" fill="#de7f52" />
+  <ellipse cx="200" cy="195" rx="47" ry="4.5" fill="#5b3d27" />
+
+  <path d="M200 196 C199 182 201 166 200 150" stroke="#5aaa5c" stroke-width="4" stroke-linecap="round" fill="none" />
+  <use href="#leaf" transform="translate(200 176) rotate(-72) scale(0.55)" />
+  <use href="#leaf" transform="translate(200 176) rotate(72) scale(0.55)" />
+  <use href="#leaf" transform="translate(200 154) rotate(-38) scale(0.6)" />
+  <use href="#leaf" transform="translate(200 154) rotate(38) scale(0.6)" />
+  <use href="#leaf" transform="translate(200 151) scale(0.38)" />
+</svg>

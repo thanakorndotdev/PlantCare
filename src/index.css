@@ -1,0 +1,74 @@
+/* สีกับค่าที่ใช้ทั้งเว็บ เปลี่ยนที่นี่ที่เดียวทุกหน้าเปลี่ยนตาม */
+:root {
+  --green: #2f7d4f;
+  --green-dark: #1f5a37;
+  --green-light: #e6f2e9;
+  --blue: #2b6fa8;
+  --blue-light: #e4f0fa;
+  --yellow: #fff4d6;
+  --orange: #c26a12;
+  --red: #d64545;
+  --bg: #f5f7f2;
+  --text: #24312a;
+  --muted: #6b7a70;
+  --border: #dfe6dd;
+  --radius: 14px;
+
+  font-family: "IBM Plex Sans Thai", system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--green);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: white;
+  color: var(--text);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--green-light);
+  border-color: var(--green);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  accent-color: var(--green);
+}
+
+textarea {
+  resize: vertical;
+}

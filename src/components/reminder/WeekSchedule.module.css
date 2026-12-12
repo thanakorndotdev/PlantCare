@@ -1,0 +1,58 @@
+.title {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.day {
+  min-width: 0;
+  min-height: 110px;
+  padding: 8px;
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.today {
+  background: var(--green-light);
+  outline: 2px solid var(--green);
+}
+
+.dayName {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.dayDate {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.plant {
+  display: block;
+  margin-top: 4px;
+  padding: 2px 6px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: white;
+  color: var(--blue);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.none {
+  color: #b3bdb5;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 700px) {
+  .days {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
